@@ -3,16 +3,19 @@
 ## Introduction
 
 !!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
+
 Users want to have high customizable, lightweight and distraction-free new tab option for their browsers. We focus on solving this issue by doing the research of our competitors and creating wire-frame for the user interface for our product.
 
 ## Methods
 
 !!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
+
 We researched our competitors using competitors analysis method. To find such companies we used search engines like Google, YouTube or DuckDuckGo using keywords such as "new tab customization", "new tab", "customize home tab" and more. Furthermore, we research the default build in browsers features to customize the new tab or home new tab.
 
 ## Findings
 
 !!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
+
 ### Competitive Analysis
 
 | Product(s) | Strengths | Weaknesses | Quality Level | Price / Cost | Platform |
@@ -63,23 +66,13 @@ Once an item is deleted, it cannot be restored. Although users receive confirmat
 The documentation is excellent, with a detailed help website, a search bar for questions, AI support, and options for live chat or phone assistance.
 
 
-Searching the websites 
 ## Conclusions
 
 !!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
 
-
-#### Findings
-##### Demographics:
-This product can be used by **any person using a web browser**, giving it a large potential audience.  
-It is particularly beneficial for people who are:
-- Highly organized  
-- Managing a lot of information (e.g., students)  
-- Interested in customization  
-
-**Target audience:** gamers, students, and office workers.
-
+Our discoveries show that our target audience of our product are **any person using a web browser** and particularly people that are highly organize, interested in customization and people that deal with managing a lot of information (e.g., students).
 
 ## Caveats
 
 !!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+
