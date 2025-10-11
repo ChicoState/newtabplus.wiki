@@ -26,6 +26,44 @@ We researched our competitors using competitors analysis method. To find such co
 
 ---
 
+
+**First Spring Goals:** Load a custom web page and set up the development environment.  
+**Competitor:** Start.me  
+
+### Evaluation and Scores for Each Heuristic
+
+#### 1. Visibility of System Status – 10/10
+Changes are displayed immediately on the website, and the interface is very responsive.
+
+#### 2. Match Between System and the Real World – 9/10
+Users can edit the new tab by simply dragging and dropping sections into columns, mirroring how we organize files in the real world.
+
+#### 3. User Control and Freedom – 8/10
+The layout limits flexibility, as files can only be placed within the defined column style. Attachments must follow a sequential order in columns rather than a freeform grid layout.
+
+#### 4. Consistency and Standards – 10/10
+The site follows common web conventions: navigation options appear at the top, the search bar is centered, and widgets follow below.
+
+#### 5. Error Prevention – 10/10
+The system double-checks all major actions before applying them and highlights significant changes in red to prevent errors.
+
+#### 6. Recognition Rather Than Recall – 8/10
+Options are clearly labeled with both icons and text, making navigation intuitive. However, there are a few unnecessary icons that cannot be removed, which slightly reduces clarity.
+
+#### 7. Flexibility and Efficiency of Use – 8/10
+Changes take effect immediately after confirmation. While this ensures accuracy, it also requires extra steps—especially for major actions like deleting a widget.
+
+#### 8. Aesthetic and Minimalist Design – 8/10
+The widget menu is clean and consistent, though some widgets lack strong aesthetic appeal.
+
+#### 9. Help Users Recognize, Diagnose, and Recover from Errors – 8/10
+Once an item is deleted, it cannot be restored. Although users receive confirmation prompts before deletion, having a recovery option or change history would improve usability and error recovery.
+
+#### 10. Help and Documentation – 10/10
+The documentation is excellent, with a detailed help website, a search bar for questions, AI support, and options for live chat or phone assistance.
+
+
+Searching the websites 
 ## Conclusions
 
 !!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
