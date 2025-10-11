@@ -13,7 +13,7 @@ We researched our competitors using competitors analysis method. To find such co
 ## Findings
 
 !!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
-### New Tab Plus – Competitive Analysis
+### Competitive Analysis
 
 | Product(s) | Strengths | Weaknesses | Quality Level | Price / Cost | Platform |
 |-------------|------------|-------------|----------------|---------------|-----------|
@@ -26,6 +26,11 @@ We researched our competitors using competitors analysis method. To find such co
 
 ---
 
+## Conclusions
+
+!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
+
+
 #### Findings
 ##### Demographics:
 This product can be used by **any person using a web browser**, giving it a large potential audience.  
@@ -36,10 +41,6 @@ It is particularly beneficial for people who are:
 
 **Target audience:** gamers, students, and office workers.
 
-
-## Conclusions
-
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
 
 ## Caveats
 
