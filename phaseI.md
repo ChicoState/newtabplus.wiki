@@ -9,8 +9,11 @@ Users want to have high customizable, lightweight and distraction-free new tab o
 ## Methods
 
 !!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
+We used several research methods focusing on already existing products and summary of what our product main feature should be. First of all we did a competitive analysis of several products. Additionally, we performed the heuristic analyses as the UX professionals. 
 
-We researched our competitors using competitors analysis method. To find such companies we used search engines like Google, YouTube or DuckDuckGo using keywords such as "new tab customization", "new tab", "customize home tab" and more. Furthermore, we research the default build in browsers features to customize the new tab or home new tab.
+We used Competitive analysis on six products such as Infinity New Tab, start.me, Momentum, Opera GX, Firefox Personalize page, and Edge. We chooses those companies as they are the ones shown in the search results when looking for new tab customization. However, we have also included several popular browsers as they have build in personalize new tab features; thus, being a non direct competitor. 
+
+Additionally, we have used Heuristic analysis on a product Start.me. We have chosen this company as it as many features that we are planning to implement. To analyze this product we were focusing on Visibility of System Status, Match Between System and the Real World, User Control and Freedom, Error Prevention, Recognition Rather Than Recall, Flexibility and Efficiency of Use, Aesthetic and Minimalist Design, Help Users Recognize, Diagnose, and Recover from Errors, and Help and Documentation. We graded each section on a scale fro m1 to 10 where 10 is the beset and one is the worst and adding comments describing why we think that is the case. 
 
 ## Findings
 
@@ -34,6 +37,7 @@ We researched our competitors using competitors analysis method. To find such co
 **Competitor:** Start.me  
 
 ### Evaluation and Scores for Each Heuristic
+Visibility of System Status, Match Between System and the Real World, User Control and Freedom, Error Prevention, Recognition Rather Than Recall, Flexibility and Efficiency of Use, Aesthetic and Minimalist Design, Help Users Recognize, Diagnose, and Recover from Errors, Help and Documentation.
 
 #### 1. Visibility of System Status – 10/10
 Changes are displayed immediately on the website, and the interface is very responsive.
