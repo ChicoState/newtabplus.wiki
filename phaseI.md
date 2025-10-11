@@ -9,6 +9,7 @@ Users want to have high customizable, lightweight and distraction-free new tab o
 ## Methods
 
 !!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
+
 We used several research methods focusing on already existing products and a summary of what our product’s main features should be. First of all, we did a competitive analysis of several products. Additionally, we performed heuristic analyses as UX professionals.
 
 We used competitive analysis on six products such as Infinity New Tab, start.me, Momentum, Opera GX, Firefox Personalize Page, and Edge. We chose those companies as they are the ones shown in the search results when looking for new tab customization. However, we have also included several popular browsers, as they have built-in personalized new tab features, thus being non-direct competitors.
