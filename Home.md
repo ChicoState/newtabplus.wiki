@@ -1,6 +1,6 @@
 # New Tab Plus
 
-!!!Brief introduction to the project and the problem it is intended to solve!!!
+Browser New Tab pages aren't very useful- providing little except a search bar that already exists. And in Chrome, it uses 80MB of memory! Our project focuses on solving such issue by using a lightweight, themeable page that can be set as the Homepage in user browsers. This page provides widgets that connect with a wide array of services- like calendars, notes, and music- that can be freely positioned. These turn a benign page into personalized, at-a-glance info. Everything can be hidden with a click, returning the tab to a distraction-free landing page.
 
 ## UX Team Members
 
