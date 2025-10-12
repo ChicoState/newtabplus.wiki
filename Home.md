@@ -19,7 +19,13 @@ Browser New Tab pages aren't very useful- providing little except a search bar t
 **Executive Summary**
 
 !!!Put phase I Executive Summary here!!!
-
+* Competitive analysis revealed opportunities to disrupt multiple segments by addressing customer needs:
+ - flexible manipulation of widgets: 
+ - easy open-box experience 
+ - low price
+* Heuristic evaluation identified strengths in design conventions, but also weaknesses
+* New personas and scenarios reflect insights of user experience needs
+* Sketches and diagrams illustrate initial concepts
 [Full phase I report](phaseI/)
 
 # Phase II: Refining interaction and designing wireframes
