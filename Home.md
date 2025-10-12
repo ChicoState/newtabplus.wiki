@@ -30,6 +30,7 @@ Browser New Tab pages aren't very useful- providing little except a search bar t
 * Sketches and diagrams illustrate initial concepts
   * Visualization for interacting with the editing new tab tool
   * Easy to follow installation of our tool tutorial
+
 [Full phase I report](phaseI/)
 
 # Phase II: Refining interaction and designing wireframes
