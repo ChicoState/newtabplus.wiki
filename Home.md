@@ -29,7 +29,9 @@ Research and design focusing on how NewTabPlus will innovate in designing a new 
   * consistent - following conventions for user interface and error prevention
   * lack of flexibility - widgets placed in columns, can't remove certain widgets
 * New personas and scenarios reflect insights of user experience needs
-  * 
+  * Ability to self express though widgets
+  * Stay organize about your schedule while keeping it the distraction free experience
+  * Consolidate schoolwork, resources, and schedules into something that can be viewed at a glance
 * Sketches and diagrams illustrate initial concepts
   * Visualization for interacting with the editing new tab tool
   * Easy to follow installation of our tool tutorial
