@@ -16,7 +16,6 @@ Ava has to leave for a class in a few minutes, but before she leaves she opens h
 
 ## 2) Vlad Korol — 23, Sacramento, California
 
-![Uploading Screenshot 2025-10-11 182658.png…]()
 
 He is a graduate student majoring in Computer Science. He is single, has two house bunnies at home, and has a part‑time job as a tutor (about 21 hours a week). He enjoys exploring wikis and forums for various topics ranging from computer‑related topics to silly cat videos. He loves collecting various stickers which he puts on the back of his laptop and water can.
 
