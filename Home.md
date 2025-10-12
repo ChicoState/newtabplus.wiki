@@ -19,14 +19,16 @@ Browser New Tab pages aren't very useful- providing little except a search bar t
 **Executive Summary**
 
 !!!Put phase I Executive Summary here!!!
+Research and design focusing on how NewTabPlus will innovate in designing a new tab for various browser ensuring its flexibility, distraction-free, and lightweight execution.
 * Competitive analysis revealed opportunities to disrupt multiple segments by addressing customer needs:
-  * flexible manipulation of widgets: 
-  * easy open-box experience 
-  * low price
+  * flexible widgets - users show dissatisfaction with restricted customization  
+  * easy open-box experience - a low learning curve that allows all users to use tool
+  * low price - users want a login-free tool 
 * Heuristic evaluation identified strengths in design conventions, but also weaknesses
-  * 
+  * consistent - following conventions for user interface and error prevention
+  * lack of flexibility - widgets placed in columns, can't remove certain widgets
 * New personas and scenarios reflect insights of user experience needs
-  *
+  * 
 * Sketches and diagrams illustrate initial concepts
   * Visualization for interacting with the editing new tab tool
   * Easy to follow installation of our tool tutorial
