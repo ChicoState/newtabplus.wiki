@@ -35,9 +35,6 @@ However, our evaluation of these companies also showed their weaknesses, such as
 
 For our Heuristic Analysis we choose a competitor's product start.me that is most similar to our product by features and is available for free to test. 
 
-
-### Evaluation and Scores for Each Heuristic
-
 The heuristics evaluated were Visibility of System Status, Match Between System and the Real World, User Control and Freedom, Error Prevention, Recognition Rather Than Recall, Flexibility and Efficiency of Use, Aesthetic and Minimalist Design, Help Users Recognize, Diagnose, and Recover from Errors, and Help and Documentation.
 
 We found that the product has a great Visibility of System Status that has no delays and is quite responsive. The product also Matches Between System and the Real World by mirroring how we organize files on a desk—by picking an item, dragging, and dropping it where we desire it to be. While it matches the system and the real world well, it does limit User Control and Freedom as users can only place items in columns, and some widgets are not possible to delete or are hidden under a paywall. The product is consistent as it follows the common conventions: navigation options appear at the top, the search bar is centered, and widgets follow below.
