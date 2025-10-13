@@ -19,16 +19,18 @@ Browser New Tab pages aren't very useful—providing little except a search bar 
 **Executive Summary**
 
 Research and design focusing on how NewTabPlus will innovate in designing a new tab for various browser ensuring its flexibility, distraction-free, and lightweight execution.
-* Competitive analysis revealed opportunities to disrupt multiple segments by addressing customer needs:
-  * Flexible widgets - users show dissatisfaction with restricted customization  
-  * Easy open-box experience - a low learning curve that allows all users to use tool
-  * Low price - users want a login-free tool 
-* Heuristic evaluation identified strengths in design conventions, but also weaknesses
-  * Consistent - following conventions for user interface and error prevention
-  * Lack of flexibility - widgets placed in columns, can't remove certain widgets
-* New personas and scenarios reflect insights of user experience needs
+
+* Competitive analysis revealed missing features among multiple competitors:
+  * Flexible widgets: Users show dissatisfaction with restricted customization  
+  * Easy out-of-box experience: A low learning curve that allows all users to get started quickly
+  * Low price: Users want an accessible, login-free tool 
+* Heuristic evaluation revealed baseline requirements, but also areas of improvement:
+  * User-changeable elements **lack design consistency** and flexibility
+  * Placement of page elements is **restricted** and irreversible
+* New personas and scenarios revealed differing use cases:
   * Ability to self express though widgets
-  * Stay organize about your schedule while keeping it the distraction free experience
+  * Fast setup with preset templates
+  * Stay organize about your schedule while keeping it a distraction free experience
   * Consolidate schoolwork, resources, and schedules into something that can be viewed at a glance
 * Sketches and diagrams illustrate initial concepts
   * Visualization for interacting with the editing new tab tool
