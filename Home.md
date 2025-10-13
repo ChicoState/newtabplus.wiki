@@ -4,8 +4,8 @@ Browser New Tab pages aren't very useful—providing little except a search bar 
 
 ## UX Team Members
 
-* **[Braden Currah]()** - !!!List of Person A's primary contributions!!!
-* **[Ivan Miziuk]()** - !!!List of Person B's primary contributions!!!
+* **[Braden Currah](https://usabilityengineering.github.io/portfolio-bacurrah/)** - Analysis, wireframes, editing
+* **[Ivan Miziuk](https://usabilityengineering.github.io/portfolio-IoneIvan/)** - Analysis, wireframes, writeup
 
 # User-Centered Design Artifacts
 
@@ -17,8 +17,6 @@ Browser New Tab pages aren't very useful—providing little except a search bar 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
 **Executive Summary**
-
-!!!Put phase I Executive Summary here!!!
 
 Research and design focusing on how NewTabPlus will innovate in designing a new tab for various browser ensuring its flexibility, distraction-free, and lightweight execution.
 * Competitive analysis revealed opportunities to disrupt multiple segments by addressing customer needs:
@@ -42,14 +40,10 @@ Research and design focusing on how NewTabPlus will innovate in designing a new 
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
-
 [Full phase II report](phaseII/)
 
 # Phase III: Prototypes and User Testing
 
 **Executive Summary**
-
-!!!Put phase II Executive Summary here!!!
 
 [Full phase III report](phaseIII/)
