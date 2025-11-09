@@ -3,7 +3,7 @@
 ## Introduction
 
 ``` Describe the general problem that the project is trying to solve and the focus of this interval of work ```
-Users want to have highly customizable, lightweight, and distraction-free new tab option for their browsers. We focus on solving this issue by conducting research on our competitors and creating a wireframe for the user interface for our product.
+Users want to have highly customizable, lightweight, and distraction-free new tab option for their browsers. We focus on solving this issue by conducting research on our competitors and creating a wire-frame for the user interface for our product.
 
 Second Sprint Goal: Add various widgets, optimize the workflow for our product.
 
@@ -16,12 +16,11 @@ We performed two methods, such as cognitive walk-through, and informal feedback,
 ### Cognitive Walk-through
 
 ```
--subject (wireframes)
++subject (wireframes)
 +evaluators( who are evaluators, novices in UX, other students within the UX)
 +personas and scenarios (tasks if not clear)
 +Which question did you ask on each step: (does the user know what to do at this point, is the user confident in the perfomring this task) (p.s. in finding section say two people performed and this are the conclusions)
 ```
-
 Reviewers were presented with an initial wire-frame and asked to provide their intuition as they navigate through the frames. Three novices in UX conducted walk-through on wire-frames. The evaluators were given this stories and persona to perform by: 
 
 ---------------------
@@ -34,6 +33,9 @@ For evaluation we asked evaluators to perform the two-question streamlined appro
 The following questions were asked:
 * Will the user know what to do at this step?
 * If the user does the right thing, will the user know that they did the right thing and is making progress toward the goal?
+
+Wire-frames Used for the evaluation:
+[Wireframes.pdf](https://github.com/user-attachments/files/23435223/Wireframes.pdf)
 
 
 ### Informal Feedback
@@ -75,3 +77,7 @@ Rename the button "Edit" in the edit mode to "Save" to negate the ambiguity. Add
 ## Caveats
 
 ``` Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. ``` 
+
+The walk though had a small set of evaluators (n=3); leading to a small set of users. Furthermore, wire-frames had no labels for the workflow of the product. Finally, the evaluation was performed only on one story, limiting the insights of product's UX issues.
+
+The audience for our presentation are all software engineers student; thus, could ignore some of the aspects that a user with low computer usage knowledge would represent. 
