@@ -42,6 +42,12 @@ Research and design focusing on how NewTabPlus will innovate in designing a new 
 
 **Executive Summary**
 
+Research and designing progressively better fidelity layout and workflow for the NewTabPlus
+* Cognitive Walkthough
+* Informal feedback
+* Wire-frames
+* 
+
 [Full phase II report](phaseII/)
 
 # Phase III: Prototypes and User Testing
