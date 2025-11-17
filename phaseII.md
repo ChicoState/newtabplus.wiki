@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This project addresses the general problem of users lacking **highly customizable, lightweight, and distraction-free new tab options** for their browsers. This initial phase of work focuses on solving this issue by conducting research on competitors and creating a foundational wireframe for the product's user interface.
+This project addresses the general problem of users lacking highly customizable, lightweight, and distraction-free new tab options for their browsers. This initial phase of work focuses on solving this issue by conducting research on competitors and creating a foundational wireframe for the product's user interface.
 
 **Second Sprint Goal:** Add various widgets and optimize the product's workflow.
 
@@ -10,13 +10,13 @@ This project addresses the general problem of users lacking **highly customizabl
 
 ## Methods
 
-To discover new insights, we performed two research methods: **cognitive walk-throughs** and **informal feedback**. Below, we describe the methods used, providing sufficient detail for reproduction.
+To discover new insights, we performed two research methods: cognitive walk-throughs and informal feedback. Below, we describe the methods used, providing sufficient detail for reproduction.
 
 ### Cognitive Walk-through
 
-This method was used to evaluate the **discoverability and clarity** of our initial design, specifically the **wireframes**, by having users perform a realistic task.
+This method was used to evaluate the discoverability and clarity of our initial design, specifically the wireframes, by having users perform a realistic task.
 
-* **Evaluators:** Three individuals who were **novices in UX** (e.g., other students within the UX course) conducted the walk-throughs.
+* **Evaluators:** Three individuals who were novices in UX (e.g., other students within the UX course) conducted the walk-throughs.
 * **Subject:** Reviewers were presented with the initial wireframes.
 * **Task and Persona:** The evaluators were given the following scenario and persona to perform the tasks:
 
@@ -34,11 +34,11 @@ Wireframes with interaction notes:
 
 ### Informal Feedback
 
-This method was used to gather **qualitative data** about desired features and user experience preferences for the demo product from a relevant audience.
+This method was used to gather qualitative data about desired features and user experience preferences for the demo product from a relevant audience.
 
-* **Subject:** Feedback was taken during the first demo of the product (the **SE demo**).
-* **Audience:** The audience consisted of **novice software developers** (students).
-* **Questions Asked:** Questions pertained to previous user experience and demand for certain features that were not available at the time. The questions were asked to a full classroom, and a number of responses were collated. The audience was asked the following questions **exactly**:
+* **Subject:** Feedback was taken during the first demo of the product (the SE demo).
+* **Audience:** The audience consisted of novice software developers (students).
+* **Questions Asked:** Questions pertained to previous user experience and demand for certain features that were not available at the time. The questions were asked to a full classroom, and a number of responses were collated. The audience was asked the following questions exactly:
     * "If you could add one widget, what would it be?"
     * "Would you prefer a Google sign-in or be sent a link?"
     * "Have any of you used an application like this before?"
@@ -51,7 +51,7 @@ For each research method, the key discoveries regarding users' needs are detaile
 
 ### Cognitive Walk-through
 
-* The cognitive walk-through revealed that the button name **"Edit" was ambiguous** when the user was in the edit mode of our program.
+* The cognitive walk-through revealed that the button name "Edit" was ambiguous when the user was in the edit mode of our program.
 * All three participants in the walk-through were successfully able to complete the described persona story and tasks.
 
 ### Informal Feedback
@@ -59,11 +59,11 @@ For each research method, the key discoveries regarding users' needs are detaile
 The audience response to the questions was:
 
 * **If you could add one widget, what would it be?**
-    * The most requested widgets were a **Calendar**, a **to-do task bar** on the home screen, a **note pad**, and an **hourly weather** option (instead of the weekly view).
+    * The most requested widgets were a Calendar, a to-do task bar on the home screen, a note pad, and an hourly weather option (instead of the weekly view).
 * **Would you prefer a Google sign-in or be sent a link?**
-    * **More people preferred Google Sign-in.**
+    * More people preferred Google Sign-in.
 * **Have any of you used an application like this before?**
-    * **No one** in the audience had previously used a similar product.
+    * No one in the audience had previously used a similar product.
 
 ---
 
@@ -71,8 +71,8 @@ The audience response to the questions was:
 
 The findings from both methods translate directly into the following UX design recommendations that will shape future work.
 
-* **Rename the button "Edit"** in the edit mode to **"Save"** to negate the ambiguity identified during the walk-through. This provides clear feedback that the user has completed their task and saved changes.
-* **Add a Calendar widget** (and other highly requested options like a to-do list/note pad) to diversify the number of widgets available in the final product.
+* Rename the button "Edit" in the edit mode to "Save" to negate the ambiguity identified during the walk-through. This provides clear feedback that the user has completed their task and saved changes.
+* Add a Calendar widget (and other highly requested options like a to-do list/note pad) to diversify the number of widgets available in the final product.
 
 ---
 
@@ -81,8 +81,8 @@ The findings from both methods translate directly into the following UX design r
 These are the considerations and limitations of the chosen methods and the findings drawn from them.
 
 * **Cognitive Walk-through Limitations:**
-    * The walk-through had a **small set of evaluators (n=3)**, leading to a small user sample.
-    * The wireframes used for the evaluation had **no explicit labels for the workflow** of the product, which might have increased initial confusion.
-    * The evaluation was performed on **only one story**, potentially limiting the insights into the product's overall UX issues.
+    * The walk-through had a small set of evaluators (n=3), leading to a small user sample.
+    * The wireframes used for the evaluation had no explicit labels for the workflow of the product, which might have increased initial confusion.
+    * The evaluation was performed on only one story, potentially limiting the insights into the product's overall UX issues.
 * **Informal Feedback Limitations:**
-    * The audience for our presentation were all **software engineering students**. This demographic may overlook aspects that a user with low computer literacy might raise, representing a potential **bias** in the collected data.
+    * The audience for our presentation were all software engineering students. This demographic may overlook aspects that a user with low computer literacy might raise, representing a potential bias in the collected data.
