@@ -58,19 +58,19 @@ For each research method, the key discoveries regarding users' needs are detaile
 
 The audience response to the questions was:
 
-* **If you could add one widget, what would it be?**
-    * The most requested widgets were a Calendar, a to-do task bar on the home screen, a note pad, and an hourly weather option (instead of the weekly view).
-* **Would you prefer a Google sign-in or be sent a link?**
-    * More people preferred Google Sign-in.
-* **Have any of you used an application like this before?**
-    * No one in the audience had previously used a similar product.
+* *"If you could add one widget, what would it be?"*
+    * Requested widgets include a calendar, a to-do list, a notepad, and an hourly weather status.
+* *"Would you prefer a Google sign-in or be sent a link?"*
+    * More people preferred Google sign-in due to existing use of the services.
+* *"Have any of you used an application like this before?"*
+    * No one in the audience indicated that they had used a similar product previously.
 
 ## Conclusions
 
 The findings from both methods translate directly into the following UX design recommendations that will shape future work.
 
-* Rename the button "Edit" in the edit mode to "Save" to negate the ambiguity identified during the walk-through. This provides clear feedback that the user has completed their task and saved changes.
-* Add a Calendar widget (and other highly requested options like a to-do list/note pad) to diversify the number of widgets available in the final product.
+* Rename the button "Edit" in the edit mode to "Save" to negate the ambiguity identified during the walk-through. Additionally, add a secondary "Cancel" button to create a way to back out of the interaction. This provides clear feedback that the user has completed their task and saved changes.
+* Add a Calendar widget (and other highly requested options like a to-do list/notepad) in order to diversify the number of widgets available in the final product.
 
 ## Caveats
 
@@ -79,6 +79,6 @@ These are the considerations and limitations of the chosen methods and the findi
 * **Cognitive Walk-through Limitations:**
     * The walk-through had a small set of evaluators (n=3), leading to a small user sample.
     * The wireframes used for the evaluation had no explicit labels for the workflow of the product, which might have increased initial confusion.
-    * The evaluation was performed on only one story, potentially limiting the insights into the product's overall UX issues.
+    * The evaluation was presented with only one task, potentially limiting the insights into the product's overall UX issues.
 * **Informal Feedback Limitations:**
     * The audience for our presentation were all software engineering students. This demographic may overlook aspects that a user with low computer literacy might raise, representing a potential bias in the collected data.
