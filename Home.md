@@ -42,11 +42,15 @@ Research and design focusing on how NewTabPlus will innovate in designing a new 
 
 **Executive Summary**
 
-Research and designing progressively better fidelity layout and workflow for the NewTabPlus
-* Cognitive Walkthough
+Research and design progressively better fidelity layout and workflow for the NewTabPlus, focusing on widget interaction and clear design.
+* Cognitive Walk-through
+    * Designed wireframes to identify the final look of the app.
+    * Resolved the ambiguity of the "Edit" button label.
 * Informal feedback
-* Wire-frames
-* 
+    * Demonstrated product to an audience of software developers to identify new widgets to add.
+    * Work on a new task for the calendar widget.
+
+
 
 [Full phase II report](phaseII/)
 
