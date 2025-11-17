@@ -11,7 +11,7 @@ Browser New Tab pages aren't very useful—providing little except a search bar 
 
 * [Personas and Scenarios](personas/)
 * [Sketches and Diagrams](sketches/)
-* [Wireframes](https://github.com/user-attachments/files/23435223/Wireframes.pdf)
+* [Wireframes](https://github.com/ChicoState/newtabplus/wiki/wireframes)
 * [Prototype](#) - Coming Soon
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
