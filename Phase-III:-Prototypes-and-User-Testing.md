@@ -2,46 +2,57 @@
 
 ## Introduction
 
-Users want to have highly customizable, lightweight, and distraction-free new tab option for their browsers. We focus on developing and condudcing a research to analyze our prototype 
+Users want to have highly customizable, lightweight, and distraction-free new tab option for their browsers. We focus on developing and conducting a research to analyze our prototype.
 
 **Third Sprint Goal:** Test the prototype for usability and satisfaction. 
 
 ## Methods
 
-We conducted the research for analyzing the prototype. 
+We conducted the research for analyzing the prototype. We had six participants engage with our prototype. The participants had to answer a couple of background questions that can be found in the attached [x18 Test Protocol-2.pdf](https://github.com/user-attachments/files/24154898/x18.Test.Protocol-2.pdf). Then, the participants were asked to complete the tasks under our observation. We recorded whether or not the task was completed or not and asked the participant to rate how satisfied they were with the completion of this task. In the end of the testing, the participants were asked debrief questions that are focused on the participant's integration with this tool in the future. The participants had access to the touchpad or wireless mouse on a mouse pad.
+## Background
+1. Have you used browser extensions in the past? Which ones?
+2. What web browser do you use most often?
+3. We plan for this app to be available as a browser extension. Would you know where to
+look if you heard about it?
 
-protocol
-number of participants
-Prototype
-(link the figma prototype) but we used the actual software
-What data were we collection
-(list the tasks)
- - did they succsed on the taks, sub goals they achieved)
-describe what the scale was 
-Mouse, and pause pad
+### Tasks
+1. You are looking at your homepage and dislike how it is organized. Try rearranging some
+of the elements on the page and save your changes.
+2. Add a new item to the homepage, position it to your liking, and save your changes.
+3. You want to create a new page for work without losing your current setup. Try creating a copy of the current layout so you can come back later.
+4. Remove some of the items from your homepage, and save your changes
+5. Try switching back to the layout you had originally.
+
+### For each tasks Questions: 
+1. Task completed: ⃞ Yes ⃞ No
+2. On a scale from 1 to 5, where 1 is "Very Dissatisfied" and 5 is "Very Satisfied",
+how would you rate completing this task on this prototype? Why?
+
+### Debrief
+1. Have you used any applications similar to this one before?
+2. What purposes would you mainly use this for?
+3. What features do you want to see added to this product?
 
 ## Results
-- task: precent completed succes
-- (ratings) average scores people gave, summary what people struggle with (using quotes or paraphrasing)
-" Mental model didn't match up with what we designed "
-aerage, and discrepancy averaging at some value
-Giving some rational to WHYYYYY the rating is what it is
-Sat bard chart 
+### Success Rate for each task:
+All tasks are completed with 100% success rate
+
+### Ratings for each task:
+
+| Task | Average        | Average Absolute Discrepancy Percentage | Reason |
+|------|----------------|------------------------------------------|----------------|
+| t1   | 4.666666667    | 12.85714286                             |                      |
+| t2   | 3.666666667    | 20                                       |                     |
+| t3   | 3.5            | 20                                       |                     |
+| t4   | 4.5            | 11.11111111                              |                     |
+| t5   | 4.666666667    | 10                                       |                     |
 
 
-DRAW CHART
-Open ended questions
 ## Conclusions
 
-Our discoveries show that our possible demographic broadly includes **any person using a web browser**, but particularly targets people that are highly organized, interested in customization, and people that deal with managing a lot of information (e.g. students).
+The conducted research showed that the designed implemented is learnable with some places to improve, such as design of storing loyout settings. The designed can be improved by adding more visual feedback when the participant commits any chagnes to the screen.
 
-## Conclusion 
-Recomendations on how your user experience design can be improved ( the more you contact to theose rationals ) the better
-
-- research:
-our product is ready to deployment
-we need to do more research of the application for (insert purpose)
-We need to do further design of some particular feature
+The research research shows that our product is ready for deployment from the design stand point.
 
 ## Caveats
 
