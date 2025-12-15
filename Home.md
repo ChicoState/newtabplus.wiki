@@ -56,4 +56,10 @@ Feedback was taken from potentials users, revealing strong existing design and i
 
 **Executive Summary**
 
+Feedback was taken from User Testing, showing the weak and strong sides of products design.
+* User Design showed the points we can improve before publishing product
+    * Participants expressed confusion during the template change
+    * Common dissatisfaction of inability to drag and drop widgets
+
+
 [Full phase III report](phaseIII/)
