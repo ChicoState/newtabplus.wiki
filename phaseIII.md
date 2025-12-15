@@ -52,11 +52,11 @@ All tasks are completed with 100% success rate
 
 | Task | Average        | Average Absolute Discrepancy Percentage | Reason |
 |------|----------------|------------------------------------------|----------------|
-| t1   | 4.666666667    | 12.85714286                              |                     |
-| t2   | 3.666666667    | 20                                       | Expected to drag    |
-| t3   | 3.5            | 20                                       | Unclear Feedback    |
-| t4   | 4.5            | 11.11111111                              |                     |
-| t5   | 4.666666667    | 10                                       |                     |
+| t1   | 4.666666667    | 12.85714286 %                              |                     |
+| t2   | 3.666666667    | 20 %                                       | Expected to drag    |
+| t3   | 3.5            | 20 %                                      | Unclear Feedback    |
+| t4   | 4.5            | 11.11111111 %                           |                     |
+| t5   | 4.666666667    | 10 %                                      |                     |
 
 
 ## Conclusions
