@@ -41,6 +41,11 @@ how would you rate completing this task on this prototype? Why?
 ### Success Rate for each task:
 All tasks are completed with 100% success rate
 
+## Calculation
+<img width="479" height="182" alt="image" src="https://github.com/user-attachments/assets/2aa9c393-57e4-4421-840e-2467cae21a93" />
+
+<img width="506" height="218" alt="image" src="https://github.com/user-attachments/assets/0214d7e2-5c7f-482b-bc60-c614275a37db" />
+
 ### Ratings for each task:
 
 | Task | Average        | Average Absolute Discrepancy Percentage | Reason |
