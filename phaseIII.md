@@ -10,6 +10,8 @@ Users want to have highly customizable, lightweight, and distraction-free new ta
 
 We conducted the research for analyzing the prototype. We had six participants engage with our prototype. The participants had to answer a couple of background questions that can be found in the attached [x18 Test Protocol-2.pdf](https://github.com/user-attachments/files/24154898/x18.Test.Protocol-2.pdf). Then, the participants were asked to complete the tasks under our observation. We recorded whether or not the task was completed or not and asked the participant to rate how satisfied they were with the completion of this task. In the end of the testing, the participants were asked debrief questions that are focused on the participant's integration with this tool in the future. The participants had access to the touchpad or wireless mouse on a mouse pad.
 
+The research was conduced on n = 6 participants.
+
 Here is the PDF file of the prototype [annotated-prototype.pdf](https://github.com/user-attachments/files/24155054/annotated-prototype.pdf)
 And here is the link of the prototype used during the user testing: <insert link>
 
