@@ -40,15 +40,20 @@ how would you rate completing this task on this prototype? Why?
 3. What features do you want to see added to this product?
 
 ## Calculation
-<img width="479" height="182" alt="image" src="https://github.com/user-attachments/assets/2aa9c393-57e4-4421-840e-2467cae21a93" />
-
-<img width="506" height="218" alt="image" src="https://github.com/user-attachments/assets/0214d7e2-5c7f-482b-bc60-c614275a37db" />
+To display the data accuracy we decided to use Relative Dispersion Model (RDM) with slight modification to calculate the sets AADP average absolute dispersion percentage. Using AADP will provide us information how much data is scattered from the mean  value. This will be applied for each task of the dataset we collected.
+<img width="772" height="208" alt="image" src="https://github.com/user-attachments/assets/55c027e6-6ed8-41d7-9e40-3290be79de00" />
 
 ## Results
 ### Success Rate for each task:
 All tasks are completed with 100% success rate
 
 ### Ratings for each task:
+
+Average Absolute Discrepancy Percentage 
+* < 10% (Minimal Scatter) Highly concentrated
+* < 20% (Low Scatter) well-clustered
+* < 50% (Scattered) moderate dispersion
+* >= 50% (Very Scattered) highly dispersed
 
 | Task | Average        | Average Absolute Discrepancy Percentage | Reason |
 |------|----------------|------------------------------------------|----------------|
@@ -57,6 +62,7 @@ All tasks are completed with 100% success rate
 | t3   | 3.5            | 20 %                                      | Unclear Feedback    |
 | t4   | 4.5            | 11.11111111 %                           |                     |
 | t5   | 4.666666667    | 10 %                                      |                     |
+
 
 
 ## Conclusions
