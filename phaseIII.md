@@ -39,14 +39,14 @@ how would you rate completing this task on this prototype? Why?
 2. What purposes would you mainly use this for?
 3. What features do you want to see added to this product?
 
-## Results
-### Success Rate for each task:
-All tasks are completed with 100% success rate
-
 ## Calculation
 <img width="479" height="182" alt="image" src="https://github.com/user-attachments/assets/2aa9c393-57e4-4421-840e-2467cae21a93" />
 
 <img width="506" height="218" alt="image" src="https://github.com/user-attachments/assets/0214d7e2-5c7f-482b-bc60-c614275a37db" />
+
+## Results
+### Success Rate for each task:
+All tasks are completed with 100% success rate
 
 ### Ratings for each task:
 
