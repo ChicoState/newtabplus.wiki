@@ -53,7 +53,7 @@ Average Absolute Discrepancy Percentage
 * < 10% (Minimal Scatter) Highly concentrated
 * < 20% (Low Scatter) well-clustered
 * < 50% (Scattered) moderate dispersion
-* >= 50% (Very Scattered) highly dispersed
+* \>= 50% (Very Scattered) highly dispersed
 
 | Task | Average        | Average Absolute Discrepancy Percentage | Reason |
 |------|----------------|------------------------------------------|----------------|
