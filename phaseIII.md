@@ -34,7 +34,7 @@ of the elements on the page and save your changes.
 5. Try switching back to the layout you had originally.
    - _**Goal:** Test the ease and efficiency of switching between saved templates._
 
-### Task followup:
+### Task followup
 1. Task completed: ⃞  Yes, ⃞  No
 2. On a scale from 1 to 5, where 1 is "Very Dissatisfied" and 5 is "Very Satisfied",
 how would you rate completing this task on this prototype? Why?
@@ -54,7 +54,7 @@ All tasks were successfully completed by all participants, however some were not
 ### Aggregated Feedback
 
 #### Calculation
-To display the data accuracy we decided to use Relative Dispersion Model (RDM) with slight modification to calculate the sets AADP (Average Absolute Discrepancy Percentage). Using AADP will provide us information how much data is scattered from the mean  value. This will be applied for each task of the dataset we collected.
+To display the data accuracy we decided to use Relative Dispersion Model (RDM) with slight modification to calculate the sets AADP (Average Absolute Discrepancy Percentage). Using AADP will provide us information how much data is scattered from the mean value. This will be applied for each task of the dataset we collected.
 <img width="386" height="104" alt="image" src="https://github.com/user-attachments/assets/55c027e6-6ed8-41d7-9e40-3290be79de00" />
 
 Average Absolute Discrepancy Percentage 
@@ -86,6 +86,6 @@ Overall, we are happy with the positive user response and some even expressed in
 
 This study has the following caveats to consider and improve upon for future studies:
 - Small number of participants (n=6)
-- Limited participation demographic: all participants were Software Engineering students.
+- Limited participation demographic: all participants were Usability Engineering students.
 - Some participants used a laptop touchpad, while later participants were given a wireless mouse.
 
