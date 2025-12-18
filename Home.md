@@ -4,8 +4,8 @@ Browser New Tab pages aren't very useful—providing little except a search bar 
 
 ## UX Team Members
 
-* **[Braden Currah](https://usabilityengineering.github.io/portfolio-bacurrah/)** - Analysis, wireframes, editing
-* **[Ivan Miziuk](https://usabilityengineering.github.io/portfolio-IoneIvan/)** - Analysis, wireframes, writeup
+* **[Braden Currah](https://usabilityengineering.github.io/portfolio-bacurrah/)** - Analysis, wireframes, editing, user testing
+* **[Ivan Miziuk](https://usabilityengineering.github.io/portfolio-IoneIvan/)** - Analysis, wireframes, writeup, user testing
 
 # User-Centered Design Artifacts
 
@@ -57,10 +57,13 @@ Feedback was taken from potentials users, revealing strong existing design and i
 
 **Executive Summary**
 
-Feedback was taken from User Testing, showing the weak and strong sides of products design.
-* User Design showed the points we can improve before publishing product
-    * Participants expressed confusion during the template change
-    * Common dissatisfaction of inability to drag and drop widgets
+Feedback was taken from User Testing, showing strong and weak sides of products design.
+* Participants were impressed by application maturity
+    * Positive response to appearance and visual design
+    * Customizing page was easy and satisfying
+* Clear and actionable areas of improvement
+    * Adjustments to Menu organization and mouse interactions
+    * More visual feedback on buttons and page changes
 
 
 [Full phase III report](phaseIII/)
